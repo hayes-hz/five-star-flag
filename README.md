@@ -1,5 +1,7 @@
 # 五星红旗 · ChineseFlag
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 用 Java Swing 的 `Graphics2D` 按《国旗法》比例绘制五星红旗，单文件、零依赖。
 
 ## 运行
